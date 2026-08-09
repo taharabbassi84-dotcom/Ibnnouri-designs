@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصاميم بن النوري | إبداع | أصالة | رؤية عصرية</title>
+    <!-- استيراد خط كاهيرو العربي لتصميم أنيق -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #5C1D24;
+            --bg-color: #F9F8F6;
+            --card-bg: #FFFFFF;
+            --text-color: #2C2C2C;
+            --accent-color: #D4AF37;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* شريط التنقل */
+        header {
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-img {
+            max-width: 50px;
+            height: auto;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        /* القسم الرئيسي (Hero) */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-logo {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .slogan {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            color: #555;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: opacity 0.3s ease, transform 0.2s;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        /* أقسام الموقع العامة */
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            text-align: center;
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        /* شبكة الخدمات والمعرض */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* نموذج التواصل */
+        form {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        /* التذييل */
+        footer {
+            background-color: #2C2C2C;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header>
+        <div class="nav-container">
+            <div class="logo-area">
+                <!-- استبدل الرابط باسم ملف الشعار الفعلي الخاص بك -->
+                <img src="1000009240.png" alt="شعار تصاميم بن النوري" class="logo-img">
+                <span class="logo-text">بن النوري</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#portfolio">الأعمال</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section id="hero" class="hero">
+        <img src="1000009240.png" alt="شعار تصاميم بن النوري" class="hero-logo">
+        <h1>تصاميم بن النوري</h1>
+        <div class="slogan">إبداع | أصالة | رؤية عصرية</div>
+        <p>نحول أفكارك ورؤيتك الفنية إلى تصاميم فريدة تنبض بالحياة، وتجمع بين دقة الفن وإبداع العصر الحديث.</p>
+        <a href="#contact" class="btn">اطلب تصميمك الآن</a>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services">
+        <h2>خدماتنا الإبداعية</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>الهويات البصرية</h3>
+                <p>تصميم شعارات احترافية ومتكاملة تعكس قيمة علامتك التجارية وتترك انطباعاً لا يُنسى.</p>
+            </div>
+            <div class="card">
+                <h3>تصاميم السوشيال ميديا</h3>
+                <p>محتوى بصري جذاب ومنشورات مصممة خصيصاً لرفع تفاعل جمهورك على منصات التواصل.</p>
+            </div>
+            <div class="card">
+                <h3>المطبوعات والنشر</h3>
+                <p>تصميم المطبوعات التجارية، الكتالوجات، والواجهات بمقاييس دقيقة وأناقة عالية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- معرض الأعمال -->
+    <section id="portfolio">
+        <h2>معرض الأعمال</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>مشروع الهوية أ</h3>
+                <p>تصميم متكامل لهوية شركة تقنية ناشئة.</p>
+            </div>
+            <div class="card">
+                <h3>حملة إعلانية ب</h3>
+                <p>تصاميم إبداعية لمنصات التواصل الاجتماعي.</p>
+            </div>
+            <div class="card">
+                <h3>غلاف كتاب ج</h3>
+                <p>تصميم فني يدمج الأصالة بالخط العربي.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section id="contact">
+        <h2>تواصل معنا</h2>
+        <form>
+            <div class="form-group">
+                <label for="name">الاسم الكريم</label>
+                <input type="text" id="name" placeholder="أدخل اسمك الكامل">
+            </div>
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" placeholder="name@example.com">
+            </div>
+            <div class="form-group">
+                <label for="message">تفاصيل المشروع أو الطلب</label>
+                <textarea id="message" placeholder="اكتب تفاصيل طلبك هنا..."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">إرسال الطلب</button>
+        </form>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - تصاميم بن النوري</p>
+    </footer>
+
+</body>
+</html>
